@@ -1,0 +1,29 @@
+p {
+    font-family: Arial, sans-serif;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.price {
+    font-size: 30px;
+}
+
+.currency {
+    font-size: 20px;
+    color: grey;
+}
+
+.stats {
+    margin-top: 10px;
+    color: rgb(1, 116, 1);
+}
+
+.desc {
+    margin-top: 10px;
+    color: grey;
+}
+
+.drop {
+    color: rgb(193, 27, 27);
+    margin-top: 10px;
+}

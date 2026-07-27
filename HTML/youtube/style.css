@@ -1,0 +1,109 @@
+body {
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    align-items: center;
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.yt-logo-container {
+    width: 50px;
+}
+
+.yt-text {
+    font-family: "Roboto", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    margin-left: 10px;
+}
+
+.yt-logo {
+    width: 100%;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar {
+    width: 60%;
+    max-width: 600px;
+    min-width: 150px;
+
+    height: 35px;
+    padding: 0 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+.video-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap : 20px;
+    padding: 20px;
+}
+
+.video-container {
+    margin: 10px;
+    width: 100%;
+
+}
+
+.video-thumbnail {
+    width: 100%;
+}
+
+.thumbnail{
+    width:100%;
+    aspect-ratio:16/9;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.video-details {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.channel-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.video-info {
+    margin-left: 10px;
+
+}
+
+.title {
+    font-size: 16px;
+    margin-top: 2px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    width: 100%;
+
+}
+
+.channel {
+    color: gray;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+.views {
+    color: gray;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
